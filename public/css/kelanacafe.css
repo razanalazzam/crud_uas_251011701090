@@ -1,0 +1,281 @@
+:root {
+    --bg-cream: #FAF7F0;
+    --bg-footer: #F2EEE3;
+    --accent-terracotta: #A4482C;
+    --accent-terracotta-hover: #8C3B22;
+    --text-primary: #2A231F;
+    --text-secondary: #6F635B;
+    --border-warm: #E5D8CB;
+    --surface-white: #FFFFFF;
+}
+
+body {
+    background-color: var(--bg-cream);
+    color: var(--text-primary);
+    font-family: "Segoe UI", "Noto Sans", system-ui, -apple-system, sans-serif;
+    line-height: 1.65;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.font-serif {
+    font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.kelana-navbar {
+    background-color: rgba(250, 247, 240, 0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border-warm);
+    padding: 0.9rem 0;
+}
+
+.kelana-brand {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 1.55rem;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    color: var(--text-primary);
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.kelana-brand:hover {
+    color: var(--accent-terracotta);
+}
+
+.kelana-nav-link {
+    color: var(--text-primary);
+    font-size: 0.92rem;
+    font-weight: 500;
+    text-decoration: none;
+    padding: 0.35rem 0.75rem;
+    transition: color 0.2s ease;
+}
+
+.kelana-nav-link:hover,
+.kelana-nav-link.active {
+    color: var(--accent-terracotta);
+}
+
+.btn-pill {
+    border-radius: 999px;
+    padding: 0.55rem 1.4rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.btn-terracotta {
+    background-color: var(--accent-terracotta);
+    border: 1px solid var(--accent-terracotta);
+    color: #FFFFFF;
+}
+
+.btn-terracotta:hover,
+.btn-terracotta:focus {
+    background-color: var(--accent-terracotta-hover);
+    border-color: var(--accent-terracotta-hover);
+    color: #FFFFFF;
+}
+
+.btn-outline-warm {
+    background-color: var(--surface-white);
+    border: 1px solid var(--border-warm);
+    color: var(--text-primary);
+}
+
+.btn-outline-warm:hover {
+    border-color: var(--accent-terracotta);
+    color: var(--accent-terracotta);
+    background-color: var(--surface-white);
+}
+
+.btn-hero-white {
+    background-color: var(--surface-white);
+    border: 1px solid var(--surface-white);
+    color: var(--text-primary);
+}
+
+.btn-hero-white:hover {
+    background-color: var(--bg-cream);
+    color: var(--accent-terracotta);
+}
+
+.hero-section {
+    position: relative;
+    min-height: 78vh;
+    display: flex;
+    align-items: center;
+    background-color: #2A231F;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(42, 35, 31, 0.42) 0%, rgba(42, 35, 31, 0.68) 100%);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: #FFFFFF;
+    max-width: 680px;
+}
+
+.hero-kicker {
+    font-size: 0.78rem;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 1rem;
+}
+
+.hero-title {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(2.6rem, 5vw, 4.2rem);
+    font-weight: 600;
+    line-height: 1.08;
+    margin-bottom: 1.25rem;
+}
+
+.filter-bar-sticky {
+    position: sticky;
+    top: 67px;
+    z-index: 1010;
+    background-color: rgba(250, 247, 240, 0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border-warm);
+    padding: 0.95rem 0;
+}
+
+.kelana-card {
+    background-color: var(--surface-white);
+    border: 1px solid var(--border-warm);
+    border-radius: 12px;
+    padding: 0.85rem;
+    height: 100%;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.kelana-card:hover {
+    border-color: var(--accent-terracotta);
+    transform: translateY(-2px);
+}
+
+.kelana-thumb {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 6px;
+    background-color: var(--bg-footer);
+}
+
+.kelana-detail-img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid var(--border-warm);
+}
+
+.kelana-badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    padding: 0.25rem 0.7rem;
+    border-radius: 999px;
+    border: 1px solid var(--border-warm);
+    background-color: var(--bg-cream);
+    color: var(--text-secondary);
+}
+
+.kelana-price {
+    color: var(--accent-terracotta);
+    font-weight: 600;
+    font-size: 0.98rem;
+}
+
+.text-muted-warm {
+    color: var(--text-secondary) !important;
+}
+
+.kelana-surface {
+    background-color: var(--surface-white);
+    border: 1px solid var(--border-warm);
+    border-radius: 12px;
+}
+
+.kelana-table {
+    border-color: var(--border-warm);
+    margin-bottom: 0;
+}
+
+.kelana-table thead th {
+    background-color: var(--bg-cream);
+    color: var(--text-secondary);
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 600;
+    border-bottom: 1px solid var(--border-warm);
+    padding: 0.9rem 0.75rem;
+}
+
+.kelana-table tbody td {
+    border-bottom: 1px solid var(--border-warm);
+    vertical-align: middle;
+    padding: 0.85rem 0.75rem;
+}
+
+.form-control,
+.form-select {
+    border-color: var(--border-warm);
+    border-radius: 8px;
+    color: var(--text-primary);
+    padding: 0.6rem 0.85rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--accent-terracotta);
+    box-shadow: 0 0 0 0.2rem rgba(164, 72, 44, 0.12);
+}
+
+.kelana-footer {
+    margin-top: auto;
+    background-color: var(--bg-footer);
+    border-top: 1px solid var(--border-warm);
+    padding: 3.25rem 0 2rem;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.kelana-footer-title {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    color: var(--text-primary);
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.85rem;
+}
+
+.dataTables_wrapper .dataTables_filter input,
+.dataTables_wrapper .dataTables_length select {
+    border: 1px solid var(--border-warm);
+    border-radius: 999px;
+    padding: 0.3rem 0.8rem;
+    background-color: var(--surface-white);
+}
+
+.dataTables_wrapper .page-item.active .page-link {
+    background-color: var(--accent-terracotta);
+    border-color: var(--accent-terracotta);
+    color: #FFFFFF;
+}
+
+.dataTables_wrapper .page-link {
+    color: var(--text-primary);
+    border-color: var(--border-warm);
+}

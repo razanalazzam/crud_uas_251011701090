@@ -1,0 +1,6 @@
+kind: wasmer.io/App.v0
+name: kelanacafe-251011701090
+package: .
+capabilities:
+  database:
+    engine: mysql
